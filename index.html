@@ -1,61 +1,1148 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Chef Warman Food Network — Sistem Operasional Dapur MBG</title>
-<meta name="description" content="Praktisi manajemen operasional dapur SPPG. Sistem produksi terukur, efisien, dan aman.">
-<meta property="og:title" content="Chef Warman Food Network">
-<meta property="og:description" content="Sistem operasional dapur MBG yang terukur dan bisa direplikasi.">
-<meta property="og:image" content="/assets/og-image.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,sans-serif;background:#0d0f13;color:#f3f0ea;line-height:1.6;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 24px}
-.wrap{max-width:640px;width:100%}
-.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#e9a53c;font-weight:600;margin-bottom:14px}
-h1{font-size:clamp(28px,5vw,48px);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
-h1 span{color:#e9a53c}
-p.lead{color:#98a0aa;font-size:16px;margin-bottom:36px;max-width:52ch}
-.links{display:flex;flex-direction:column;gap:10px}
-a.link{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;background:#161a21;border:1px solid #262c36;border-radius:12px;text-decoration:none;color:#f3f0ea;transition:all .2s}
-a.link:hover{border-color:#e9a53c;transform:translateY(-1px)}
-a.link .t{font-weight:600;font-size:15px}
-a.link .d{color:#98a0aa;font-size:12px;margin-top:2px}
-a.link .a{color:#e9a53c;font-size:18px}
-a.link.hl{background:linear-gradient(135deg,rgba(233,165,60,.12),rgba(233,165,60,.03));border-color:rgba(233,165,60,.35)}
-.foot{margin-top:40px;padding-top:22px;border-top:1px solid #262c36;color:#5a616b;font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chef Warman | Konsultan Sistem Dapur — CWFN, SmartChef & UDEA</title>
+  <meta name="description" content="Chef Warman — Praktisi & Konsultan Sistem Operasional Dapur (PT Baamiis Berkah Nusantara / CWFN). Pengalaman dapur massal 1.500–5.000+ porsi/hari. Webinar gratis setiap Sabtu 19.30 WIB, belajar ilmu cari uang di UDEA & tools Kitchen OS di smartchef.my.id." />
+  <meta name="keywords" content="Chef Warman, CWFN, SmartChef, UDEA, konsultan dapur, sistem operasional dapur, MBG, SPPG, katering, HPP, Kitchen OS, webinar gratis F&B, chef warman instagram, chef warman youtube" />
+  <meta name="author" content="Chef Warman" />
+  <link rel="canonical" href="https://chefwarman.my.id/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://chefwarman.my.id/" />
+  <meta property="og:title" content="Chef Warman | Dapur Berantakan Bukan Salah Tim Anda — Tapi Sistemnya" />
+  <meta property="og:description" content="Dari pengalaman menangani produksi ribuan porsi per hari, saya merakit sistem, ilmu mencari uang di F&B, dan tools operasional agar dapur Anda siap sebelum jam sibuk. Webinar gratis setiap Sabtu 19.30 WIB." />
+  <meta property="og:image" content="https://chefwarman.my.id/assets/logo-cwfn.png" />
+  <meta property="og:locale" content="id_ID" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chef Warman | Konsultan Sistem Dapur" />
+  <meta name="twitter:description" content="Praktisi dapur massal & konsultan sistem operasional dapur. Webinar gratis setiap Sabtu 19.30 WIB. Ekosistem CWFN, SmartChef, UDEA." />
+  <meta name="twitter:image" content="https://chefwarman.my.id/assets/logo-cwfn.png" />
+
+  <!-- Favicon SVG inline -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F4C5C'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='30' font-weight='700' fill='%23E36414' text-anchor='middle'%3ECW%3C/text%3E%3C/svg%3E" />
+
+  <!-- JSON-LD Schema: Person (Chef Warman) + sameAs lintas platform -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chef Warman",
+    "alternateName": "Warman",
+    "url": "https://chefwarman.my.id",
+    "image": "https://chefwarman.my.id/assets/logo-cwfn.png",
+    "jobTitle": "Konsultan Sistem Operasional Dapur",
+    "description": "Praktisi & Konsultan Sistem Operasional Dapur di bawah PT Baamiis Berkah Nusantara (CWFN). Pengalaman dapur massal 1.500–5.000+ porsi/hari, termasuk Dapur MBG Sudimara Barat 2.",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "PT Baamiis Berkah Nusantara (CWFN)",
+      "url": "https://chefwarman.my.id"
+    },
+    "email": "mailto:chefwarman131@gmail.com",
+    "telephone": "+6281545054467",
+    "sameAs": [
+      "https://www.instagram.com/chef_warman/",
+      "https://youtube.com/@chef_warman?si=fCtDuWG09HCFrl4P",
+      "https://www.facebook.com/share/1A7u4maQV2/"
+    ],
+    "knowsAbout": [
+      "Sistem Operasional Dapur",
+      "Manajemen Dapur Massal",
+      "Kitchen OS",
+      "HPP & Pengendalian Anggaran",
+      "SOP Prep vs Cook",
+      "MBG / SPPG",
+      "Katering",
+      "Bisnis F&B"
+    ]
+  }
+  </script>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kitchen: '#0F4C5C',
+            orange: '#E36414',
+            emerald: '#10B981',
+            ink: '#0F172A',
+            muted: '#475569',
+            surface: '#F8FAFC'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    html { -webkit-text-size-adjust: 100%; }
+    body { font-family: 'Inter', system-ui, sans-serif; background-color: #F8FAFC; color: #0F172A; }
+
+    .logo-fallback {
+      display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #0F4C5C 0%, #155e75 100%);
+      color: #fff; font-weight: 800; letter-spacing: .5px;
+    }
+    .card { transition: transform .2s ease, box-shadow .2s ease; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -18px rgba(15,76,92,.35); }
+
+    details > summary { list-style: none; cursor: pointer; }
+    details > summary::-webkit-details-marker { display: none; }
+    details[open] .chev { transform: rotate(180deg); }
+    .chev { transition: transform .2s ease; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .card, .chev { transition: none; }
+    }
+
+    .form-field {
+      width: 100%;
+      background: #fff;
+      border: 1.5px solid #CBD5E1;
+      border-radius: 0.75rem;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.95rem;
+      color: #0F172A;
+      transition: border-color .15s ease, box-shadow .15s ease;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .form-field:focus {
+      outline: none;
+      border-color: #0F4C5C;
+      box-shadow: 0 0 0 3px rgba(15,76,92,.15);
+    }
+    .form-label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #0F172A;
+      margin-bottom: 0.35rem;
+    }
+    select.form-field {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%230F4C5C' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 0.9rem center;
+      background-size: 16px;
+      padding-right: 2.4rem;
+    }
+  </style>
 </head>
-<body>
-<div class="wrap">
-  <div class="kicker">Chef Warman Food Network</div>
-  <h1>Sistem operasional dapur <span>yang bisa diukur.</span></h1>
-  <p class="lead">Praktisi manajemen produksi dapur MBG/SPPG. Membangun sistem yang efisien, terukur, dan bisa direplikasi — bukan sekadar resep.</p>
-  
-  <div class="links">
-    <a class="link hl" href="https://lynk.id/usepw" target="_blank" rel="noopener">
-      <div><div class="t">Produk &amp; Kelas Digital</div><div class="d">Template SOP, panduan, kelas produksi dapur</div></div>
-      <div class="a">→</div>
-    </a>
-    <a class="link" href="/handout/">
-      <div><div class="t">Handout Webinar</div><div class="d">Menu Sat Set, Anti Ribet, Hemat Budget</div></div>
-      <div class="a">→</div>
-    </a>
-    <a class="link" href="/pilot/">
-      <div><div class="t">Pilot Pengukuran 3 SPPG</div><div class="d">Daftar program pendampingan awal</div></div>
-      <div class="a">→</div>
-    </a>
-    <a class="link" href="https://wa.me/628121034602" target="_blank" rel="noopener">
-      <div><div class="t">Konsultasi via WhatsApp</div><div class="d">08121034602</div></div>
-      <div class="a">→</div>
-    </a>
-  </div>
-  
-  <div class="foot">
-    <span>© 2026 Chef Warman Food Network</span>
-    <span>chefwarman.my.id</span>
-  </div>
-</div>
+
+<body class="bg-surface text-ink antialiased">
+
+  <!-- ===================== KONFIGURASI WEBINAR (EDIT DI SINI) ===================== -->
+  <script>
+    /* ============================================================
+       EDIT BAGIAN INI SAJA UNTUK MENGUBAH TEMA MINGGU BERJALAN.
+       Tidak perlu menyentuh struktur HTML di bawah.
+       ============================================================ */
+    var WEBINAR_CONFIG = {
+      tanggalSabtu: "Sabtu ini, 19.30 – 20.30 WIB",
+      temaMingguIni: "Cara Buka Toko Online F&B Gratis — etalase 5 menit, order otomatis via WhatsApp",
+      linkGrupAtauZoom: "",
+      nomorWa: "6281545054467"
+    };
+    /* ============================================================ */
+  </script>
+
+  <!-- ===================== NAVBAR STICKY ===================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 min-w-0">
+        <span class="w-9 h-9 rounded-lg overflow-hidden logo-fallback text-[11px] shrink-0">
+          <img src="assets/logo-cwfn.png" alt="Logo CWFN" class="w-full h-full object-contain bg-white" onerror="this.style.display='none'">
+        </span>
+        <span class="leading-tight min-w-0">
+          <span class="block text-sm font-extrabold text-kitchen truncate">Chef Warman</span>
+          <span class="block text-[10px] font-medium text-muted truncate">Konsultan Sistem Dapur</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-0.5 text-sm font-semibold text-muted">
+        <a href="#tentang" class="px-3 py-2 rounded-lg hover:text-kitchen hover:bg-slate-100 transition">Tentang</a>
+        <a href="#webinar" class="px-3 py-2 rounded-lg hover:text-kitchen hover:bg-slate-100 transition">Webinar Gratis</a>
+        <a href="#belajar" class="px-3 py-2 rounded-lg hover:text-kitchen hover:bg-slate-100 transition">Belajar (UDEA)</a>
+        <a href="#tools" class="px-3 py-2 rounded-lg hover:text-kitchen hover:bg-slate-100 transition">Tools (SmartChef)</a>
+        <a href="#prinsip" class="px-3 py-2 rounded-lg hover:text-kitchen hover:bg-slate-100 transition">Prinsip Kerja</a>
+        <a href="https://wa.me/6281545054467" target="_blank" rel="noopener noreferrer"
+           class="ml-2 bg-orange hover:bg-orange/90 text-white px-4 py-2 rounded-lg font-bold shadow-sm transition">
+          Konsultasi WA
+        </a>
+      </nav>
+
+      <div class="lg:hidden flex items-center gap-2">
+        <a href="https://wa.me/6281545054467" target="_blank" rel="noopener noreferrer"
+           class="bg-orange hover:bg-orange/90 text-white text-xs font-bold px-3 py-2 rounded-lg shadow-sm transition">
+          Konsultasi WA
+        </a>
+        <button id="menuBtn" aria-label="Buka menu" aria-expanded="false"
+                class="w-9 h-9 rounded-lg border border-slate-300 flex items-center justify-center text-kitchen">
+          <svg id="iconMenu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white">
+      <nav class="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-1 text-sm font-semibold text-muted">
+        <a href="#tentang" class="px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-kitchen">Tentang</a>
+        <a href="#webinar" class="px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-kitchen">Webinar Gratis</a>
+        <a href="#belajar" class="px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-kitchen">Belajar (UDEA)</a>
+        <a href="#tools" class="px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-kitchen">Tools (SmartChef)</a>
+        <a href="#prinsip" class="px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-kitchen">Prinsip Kerja</a>
+        <a href="#sosial-media" class="px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-kitchen">Sosial Media</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="relative overflow-hidden">
+      <div aria-hidden="true" class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-kitchen/5 blur-2xl"></div>
+      <div aria-hidden="true" class="absolute top-40 -left-20 w-56 h-56 rounded-full bg-orange/5 blur-2xl"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-12 sm:pt-16 sm:pb-20 relative">
+        <span class="inline-flex items-center gap-2 bg-kitchen/10 text-kitchen text-[11px] sm:text-xs font-bold tracking-wide px-3 py-1.5 rounded-full">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 6L9 17l-5-5"/>
+          </svg>
+          Praktisi Dapur Massal • MBG/SPPG &amp; Katering
+        </span>
+
+        <h1 class="mt-5 text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight text-ink max-w-4xl">
+          Dapur Berantakan Bukan Salah Tim Anda—Tapi Karena
+          <span class="text-kitchen">Sistemnya Masih di Kepala.</span>
+        </h1>
+
+        <p class="mt-5 text-base sm:text-lg text-muted leading-relaxed max-w-2xl">
+          Saya <strong class="text-ink">Chef Warman</strong>. Dari pengalaman menangani produksi ribuan porsi per hari,
+          saya merakit sistem, ilmu mencari uang di F&amp;B, dan tools operasional agar dapur Anda
+          siap sebelum jam sibuk.
+        </p>
+
+        <!-- CTA (Revisi #3 & #4) -->
+        <div class="mt-7 flex flex-col sm:flex-row gap-3">
+          <a href="https://smartchef.my.id" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange/90 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-orange/20 transition">
+            Lihat Sistem &amp; Tools di smartchef.my.id
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8"/>
+            </svg>
+          </a>
+          <a href="https://udea-digital-entrepreneur-academy.ai.studio/?ref=002UDEA4602UW" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 border-2 border-kitchen text-kitchen hover:bg-kitchen hover:text-white font-bold px-6 py-3.5 rounded-xl transition">
+            Belajar Ilmu Cari Uang di UDEA
+          </a>
+        </div>
+
+        <div class="mt-10 sm:mt-12">
+          <p class="text-[11px] font-semibold tracking-widest uppercase text-muted mb-3">Pilar Ekosistem Resmi</p>
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-3 py-2 shadow-sm">
+              <span class="w-9 h-9 rounded-md overflow-hidden logo-fallback text-[9px] shrink-0">
+                <img src="assets/logo-cwfn.png" alt="Logo CWFN" class="w-full h-full object-contain bg-white" onerror="this.style.display='none'">
+              </span>
+              <span class="text-xs font-bold text-kitchen leading-tight">CWFN<br><span class="text-[10px] font-medium text-muted">PT Baamiis Berkah Nusantara</span></span>
+            </div>
+            <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-3 py-2 shadow-sm">
+              <span class="w-9 h-9 rounded-md overflow-hidden logo-fallback text-[9px] shrink-0">
+                <img src="assets/logo-smartchef.png" alt="Logo SmartChef" class="w-full h-full object-contain bg-white" onerror="this.style.display='none'">
+              </span>
+              <span class="text-xs font-bold text-kitchen leading-tight">SmartChef<br><span class="text-[10px] font-medium text-muted">Kitchen OS &amp; Tools</span></span>
+            </div>
+            <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-3 py-2 shadow-sm">
+              <span class="w-9 h-9 rounded-md overflow-hidden logo-fallback text-[9px] shrink-0">
+                <img src="assets/logo-udea.png" alt="Logo UDEA" class="w-full h-full object-contain bg-white" onerror="this.style.display='none'">
+              </span>
+              <span class="text-xs font-bold text-kitchen leading-tight">UDEA<br><span class="text-[10px] font-medium text-muted">Digital Entrepreneur Academy</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION 2: BACK STORY ===================== -->
+    <section id="tentang" class="bg-white border-y border-slate-200 py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <p class="text-xs font-bold tracking-widest uppercase text-orange">Back Story &amp; Bukti Lapangan</p>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-ink tracking-tight max-w-3xl">
+          Saya tidak belajar sistem dapur dari seminar. Saya belajar dari jam sibuk yang tidak bisa ditawar.
+        </h2>
+
+        <div class="mt-7 grid md:grid-cols-3 gap-5 text-[15px] leading-relaxed text-muted">
+          <p>
+            Di dapur massal, jam persiapan seringkali lebih berisik daripada kompornya. Jadwal yang seharusnya
+            jadi acuan malah tenggelam di grup WhatsApp—tertimpa chat "sudah di-<em>prep</em> belum?", foto bahan,
+            dan tanya ulang yang sebenarnya sudah dijawab kemarin.
+          </p>
+          <p>
+            Akibatnya klasik: <em>prep</em> dan <em>cook</em> saling menyalahkan. Crew merasa sudah bekerja,
+            tapi target porsi meleset. Kebocoran HPP baru ketahuan di akhir bulan—padahal penyebabnya sudah
+            terjadi sejak minggu pertama.
+          </p>
+          <p>
+            Titik baliknya sederhana: <strong class="text-ink">keluarkan jadwal dari kepala, pisahkan fase dengan tegas,
+            dan kendalikan angka sebelum kompor menyala.</strong> Sejak itu, dapur bisa jalan tanpa harus ditunggui terus.
+          </p>
+        </div>
+
+        <div class="mt-10 grid md:grid-cols-3 gap-5">
+          <article class="card bg-surface border border-slate-200 rounded-2xl p-6">
+            <div class="w-11 h-11 rounded-xl bg-kitchen/10 text-kitchen flex items-center justify-center mb-4">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 11h18M5 11V7a2 2 0 012-2h10a2 2 0 012 2v4M6 11v6a2 2 0 002 2h8a2 2 0 002-2v-6"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-ink">1.500–5.000+ porsi/hari</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Pengalaman langsung di dapur massal, termasuk Dapur MBG Sudimara Barat 2. Bukan teori—
+              angka produksi harian yang harus konsisten.
+            </p>
+          </article>
+
+          <!-- Revisi #1: WHITE GAP -> Pendekatan Hasil Akhir -->
+          <article class="card bg-surface border border-slate-200 rounded-2xl p-6">
+            <div class="w-11 h-11 rounded-xl bg-orange/10 text-orange flex items-center justify-center mb-4">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-ink">Pendekatan Hasil Akhir</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Fokus pada hasil yang bisa diukur di lapangan—bukan sekadar teori atau klaim instan.
+              Setiap perbaikan harus terlihat dampaknya pada operasional dapur.
+            </p>
+          </article>
+
+          <article class="card bg-surface border border-slate-200 rounded-2xl p-6">
+            <div class="w-11 h-11 rounded-xl bg-emerald/10 text-emerald flex items-center justify-center mb-4">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 7h16M4 12h10M4 17h7"/><path d="M17 15l2 2 3-3"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-ink">Ekosistem Terpadu</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Edukasi lewat <strong class="text-ink">UDEA</strong> + tools digital di
+              <strong class="text-ink">smartchef.my.id</strong>. Ilmu dan alat jalan beriringan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: FREE WEBINAR MINGGUAN ===================== -->
+    <section id="webinar" class="py-14 sm:py-20 bg-surface">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+        <div class="flex flex-col gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex items-center gap-1.5 bg-orange text-white text-[11px] font-extrabold tracking-wide px-3 py-1.5 rounded-full shadow-sm">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>
+              </svg>
+              GRATIS • SETIAP SABTU 19.30 WIB
+            </span>
+            <span class="inline-flex items-center gap-1.5 bg-emerald/10 text-emerald text-[11px] font-bold px-3 py-1.5 rounded-full">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Terbatas • Wajib Daftar via WA
+            </span>
+          </div>
+
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-ink tracking-tight max-w-3xl">
+            Webinar Gratis &amp; Diskusi Dapur / Bisnis F&amp;B
+          </h2>
+          <p class="text-muted leading-relaxed max-w-2xl">
+            Setiap <strong class="text-ink">Sabtu, 19.30 – 20.30 WIB</strong>. Format: pemaparan materi praktis
+            (30–40 menit) + <strong class="text-ink">sesi diskusi &amp; bedah masalah langsung</strong> (20–30 menit)
+            bersama Chef Warman. Belum siap beli tools atau membership? Mulai dari sini—gratis.
+          </p>
+
+          <!-- Revisi #2: syarat wajib follow medsos -->
+          <div class="mt-2 inline-flex items-start gap-2 bg-kitchen/5 border border-kitchen/20 rounded-xl px-4 py-3 text-sm text-ink max-w-2xl">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F4C5C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 mt-0.5" aria-hidden="true">
+              <path d="M20 6L9 17l-5-5"/>
+            </svg>
+            <span>
+              <strong>Syarat ikut:</strong> wajib follow minimal <strong>salah satu</strong> akun media sosial resmi Chef Warman
+              (Instagram, YouTube, atau Facebook). Link ada di bagian <a href="#sosial-media" class="font-bold text-kitchen underline decoration-orange/60 underline-offset-2 hover:text-orange">Sosial Media</a> di bawah.
+            </span>
+          </div>
+        </div>
+
+        <!-- KARTU SOROTAN: JADWAL SABTU INI -->
+        <div class="mt-8 bg-white border-2 border-kitchen/20 rounded-2xl p-5 sm:p-6 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-kitchen/10 text-kitchen flex items-center justify-center shrink-0">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/>
+              </svg>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p class="text-[11px] font-bold tracking-widest uppercase text-orange">Jadwal Sabtu Ini</p>
+              <p id="webinarTanggal" class="mt-1 text-lg sm:text-xl font-extrabold text-ink leading-snug"></p>
+              <p id="webinarTema" class="mt-2 text-sm sm:text-base text-muted leading-relaxed"></p>
+              <div class="mt-4 flex flex-col sm:flex-row gap-2">
+                <a id="webinarLink" href="#" target="_blank" rel="noopener noreferrer"
+                   class="hidden inline-flex items-center justify-center gap-2 bg-kitchen hover:bg-kitchen/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
+                  Buka Link Grup / Meeting
+                </a>
+                <a href="#formWebinar"
+                   class="inline-flex items-center justify-center gap-2 border-2 border-orange text-orange hover:bg-orange hover:text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
+                  Daftar Webinar Gratis
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 TEMA + DISKUSI -->
+        <div class="mt-10">
+          <h3 class="text-xl sm:text-2xl font-extrabold text-ink tracking-tight">
+            4 Tema Utama (Rotasi Mingguan) + Sesi Diskusi
+          </h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed max-w-2xl">
+            Tema berputar tiap minggu. Pilih tema yang paling ingin Anda bahas di form pendaftaran—
+            sesi diskusi tetap terbuka untuk semua kendala dapur/bisnis F&amp;B.
+          </p>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-4">
+            <article class="card bg-white border border-slate-200 rounded-2xl p-5">
+              <div class="flex items-start gap-3">
+                <span class="w-8 h-8 rounded-lg bg-kitchen text-white text-xs font-extrabold flex items-center justify-center shrink-0">1</span>
+                <div class="min-w-0">
+                  <h4 class="text-base font-extrabold text-ink leading-snug">Cara Buka Toko Online F&amp;B Gratis</h4>
+                  <p class="mt-2 text-sm text-muted leading-relaxed">
+                    Praktik membuat etalase toko online dalam 5 menit (maks. 15 produk) dan terima order
+                    otomatis via WhatsApp menggunakan <strong class="text-ink">toko.smartchef.my.id</strong>.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="card bg-white border border-slate-200 rounded-2xl p-5">
+              <div class="flex items-start gap-3">
+                <span class="w-8 h-8 rounded-lg bg-kitchen text-white text-xs font-extrabold flex items-center justify-center shrink-0">2</span>
+                <div class="min-w-0">
+                  <h4 class="text-base font-extrabold text-ink leading-snug">Cara Operasional Aplikasi Tim Persiapan</h4>
+                  <p class="mt-2 text-sm text-muted leading-relaxed">
+                    Menghentikan drama grup WA dapur—demo alur kerja crew tanpa password (centang tugas)
+                    dan pengaturan jadwal admin pakai PIN
+                    (<strong class="text-ink">lp-persiapan.smartchef.my.id</strong>).
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="card bg-white border border-slate-200 rounded-2xl p-5">
+              <div class="flex items-start gap-3">
+                <span class="w-8 h-8 rounded-lg bg-kitchen text-white text-xs font-extrabold flex items-center justify-center shrink-0">3</span>
+                <div class="min-w-0">
+                  <h4 class="text-base font-extrabold text-ink leading-snug">Cara Tambah Belajar &amp; Tambah Income dengan UDEA</h4>
+                  <p class="mt-2 text-sm text-muted leading-relaxed">
+                    Strategi belajar ilmu mencari uang dan membuka peluang penghasilan tambahan melalui
+                    produk &amp; membership UDEA.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="card bg-white border border-slate-200 rounded-2xl p-5">
+              <div class="flex items-start gap-3">
+                <span class="w-8 h-8 rounded-lg bg-kitchen text-white text-xs font-extrabold flex items-center justify-center shrink-0">4</span>
+                <div class="min-w-0">
+                  <h4 class="text-base font-extrabold text-ink leading-snug">Operasional CWFN Kitchen OS</h4>
+                  <p class="mt-2 text-sm text-muted leading-relaxed">
+                    Membedah sistem dapur skala 100–10.000+ porsi/hari: siklus menu 5–80 hari, pemisahan
+                    belanja PREP vs. DIRECT/BDD, lembar receiving, dan SOP prep vs. cook.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="card bg-kitchen text-white rounded-2xl p-5 sm:col-span-2">
+              <div class="flex items-start gap-3">
+                <span class="w-8 h-8 rounded-lg bg-emerald text-white flex items-center justify-center shrink-0">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                  </svg>
+                </span>
+                <div class="min-w-0">
+                  <h4 class="text-base font-extrabold leading-snug">+ Sesi Diskusi Terbuka</h4>
+                  <p class="mt-2 text-sm text-slate-200 leading-relaxed">
+                    Tanya jawab dan bedah langsung kendala dapur atau bisnis F&amp;B peserta bersama
+                    Chef Warman. Bawa masalah nyata Anda—kita cari celah solusinya bersama.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- FORM PENDAFTARAN -->
+        <div id="formWebinar" class="mt-10 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold tracking-widest uppercase text-orange">Pendaftaran</p>
+            <h3 class="mt-1 text-xl sm:text-2xl font-extrabold text-ink tracking-tight">
+              Daftar Webinar Gratis — Kirim via WhatsApp
+            </h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Isi 4 kolom di bawah, lalu klik tombol. Pesan akan otomatis terformat di WhatsApp
+              Chef Warman—Anda tinggal tekan kirim. Tanpa biaya, tanpa aplikasi tambahan.
+            </p>
+
+            <form id="webinarForm" class="mt-6 space-y-4" novalidate>
+              <div>
+                <label class="form-label" for="wbNama">Nama Lengkap <span class="text-orange">*</span></label>
+                <input id="wbNama" name="wbNama" type="text" required
+                       class="form-field" placeholder="Contoh: Budi Santoso" autocomplete="name" />
+              </div>
+
+              <div>
+                <label class="form-label" for="wbWa">Nomor WhatsApp Aktif <span class="text-orange">*</span></label>
+                <input id="wbWa" name="wbWa" type="tel" required inputmode="tel"
+                       class="form-field" placeholder="Contoh: 0812xxxxxxx" autocomplete="tel" />
+              </div>
+
+              <div>
+                <label class="form-label" for="wbJenis">Jenis Usaha / Dapur <span class="text-orange">*</span></label>
+                <select id="wbJenis" name="wbJenis" required class="form-field">
+                  <option value="">— Pilih salah satu —</option>
+                  <option value="Pelaku F&B">Pelaku F&amp;B</option>
+                  <option value="Katering">Katering</option>
+                  <option value="Dapur MBG-SPPG">Dapur MBG-SPPG</option>
+                  <option value="Chef">Chef</option>
+                  <option value="Pemula">Pemula</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="form-label" for="wbTema">Tema yang Paling Ingin Dibahas <span class="text-orange">*</span></label>
+                <select id="wbTema" name="wbTema" required class="form-field">
+                  <option value="">— Pilih tema —</option>
+                  <option value="Cara Buka Toko Online F&B Gratis">Cara Buka Toko Online F&amp;B Gratis</option>
+                  <option value="Cara Operasional Aplikasi Tim Persiapan">Cara Operasional Aplikasi Tim Persiapan</option>
+                  <option value="Cara Tambah Belajar & Tambah Income dengan UDEA">Cara Tambah Belajar &amp; Tambah Income dengan UDEA</option>
+                  <option value="Operasional CWFN Kitchen OS">Operasional CWFN Kitchen OS</option>
+                  <option value="Semua Tema / Diskusi Umum">Semua Tema / Diskusi Umum</option>
+                </select>
+              </div>
+
+              <p id="formError" class="hidden text-sm font-semibold text-red-600">
+                Mohon lengkapi semua kolom bertanda * sebelum mendaftar.
+              </p>
+
+              <button type="submit"
+                      class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange/90 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-orange/20 transition">
+                Daftar Webinar Gratis Sekarang
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </button>
+
+              <p class="text-xs text-muted leading-relaxed">
+                Dengan mendaftar, Anda akan diarahkan ke WhatsApp resmi Chef Warman
+                (<strong class="text-ink">0815-4505-4467</strong>) dengan pesan terformat otomatis.
+              </p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== SECTION 3: PILIH JALUR ANDA ===================== -->
+    <section class="py-14 sm:py-20 bg-white border-t border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <p class="text-xs font-bold tracking-widest uppercase text-orange">Pilih Jalur Anda</p>
+        <!-- Revisi #5: bahasa bayi -->
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-ink tracking-tight max-w-3xl">
+          Dua pilar. Satu tujuan: dapur Anda profit dan bisa jalan sendiri tanpa harus terus diawasi.
+        </h2>
+
+        <!-- PILAR 1: UDEA -->
+        <div id="belajar" class="mt-9 bg-surface border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+            <span class="w-16 h-16 rounded-xl overflow-hidden logo-fallback text-xs shrink-0">
+              <img src="assets/logo-udea.png" alt="Logo UDEA" class="w-full h-full object-contain bg-white" onerror="this.style.display='none'">
+            </span>
+            <div class="min-w-0">
+              <span class="inline-block text-[11px] font-bold tracking-widest uppercase text-orange">Pilar 1 — Edukasi</span>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-ink">Edukasi &amp; Tambah Pemasukan (UDEA)</h3>
+              <p class="mt-1 text-sm text-muted leading-relaxed">
+                <strong class="text-ink">Untuk:</strong> Chef, pelaku F&amp;B, dan siapa saja yang ingin belajar
+                ilmu mencari uang dan menambah sumber pemasukan.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-5 flex flex-col sm:flex-row gap-3">
+            <a href="https://udea-digital-entrepreneur-academy.ai.studio/?ref=002UDEA4602UW" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange/90 text-white font-bold px-5 py-3 rounded-xl shadow-md shadow-orange/20 transition">
+              Belajar &amp; Gabung Membership UDEA
+            </a>
+            <a href="https://wa.me/6281545054467" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 border-2 border-kitchen text-kitchen hover:bg-kitchen hover:text-white font-bold px-5 py-3 rounded-xl transition">
+              Tanya Detail via WA
+            </a>
+          </div>
+        </div>
+
+        <!-- PILAR 2: SMART CHEF -->
+        <div id="tools" class="mt-8 bg-surface border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+            <span class="w-16 h-16 rounded-xl overflow-hidden logo-fallback text-xs shrink-0">
+              <img src="assets/logo-smartchef.png" alt="Logo SmartChef" class="w-full h-full object-contain bg-white" onerror="this.style.display='none'">
+            </span>
+            <div class="min-w-0 flex-1">
+              <span class="inline-block text-[11px] font-bold tracking-widest uppercase text-emerald">Pilar 2 — Tools</span>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-ink">Produk Digital &amp; Tools Kitchen OS (smartchef.my.id)</h3>
+              <p class="mt-1 text-sm text-muted leading-relaxed">
+                Etalase <em>tools</em> operasional dapur: mulai dari yang gratis sampai layanan <em>Terima Beres</em>.
+              </p>
+            </div>
+            <a href="https://smartchef.my.id" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 border-2 border-kitchen text-kitchen hover:bg-kitchen hover:text-white font-bold px-4 py-2.5 rounded-xl text-sm transition shrink-0">
+              Buka smartchef.my.id
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="mt-7 grid md:grid-cols-3 gap-5">
+
+            <!-- Produk 1 — Revisi #2 & #6: hapus "Lead Magnet F&B" + tambah syarat follow medsos -->
+            <article class="card bg-white border border-slate-200 rounded-2xl p-5 flex flex-col">
+              <div class="flex items-center gap-2">
+                <span class="inline-flex items-center gap-1 bg-emerald/10 text-emerald text-[11px] font-bold px-2.5 py-1 rounded-full">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  GRATIS
+                </span>
+              </div>
+              <h4 class="mt-3 text-lg font-extrabold text-ink">SmartChef Toko</h4>
+              <p class="mt-2 text-sm text-muted leading-relaxed flex-1">
+                Buat toko online F&amp;B dalam 5 menit. Login Google, hingga 15 produk,
+                checkout langsung ke WhatsApp. Tanpa ribet, tanpa biaya.
+              </p>
+              <div class="mt-3 flex items-start gap-2 bg-kitchen/5 border border-kitchen/20 rounded-lg px-3 py-2 text-xs text-ink">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0F4C5C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 mt-0.5" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span>Wajib follow minimal <strong>salah satu</strong> akun medsos resmi Chef Warman.</span>
+              </div>
+              <!-- GANTI_URL_TOKO_GRATIS: ganti href di bawah dengan URL resmi SmartChef Toko -->
+              <a href="#" target="_blank" rel="noopener noreferrer"
+                 class="mt-4 inline-flex items-center justify-center gap-2 bg-kitchen hover:bg-kitchen/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
+                Buat Toko Gratis
+              </a>
+            </article>
+
+            <!-- Produk 2 -->
+            <article class="card bg-white border border-slate-200 rounded-2xl p-5 flex flex-col">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center gap-1 bg-orange text-white text-[11px] font-bold px-2.5 py-1 rounded-full">
+                  PROMO Rp99.000/thn
+                </span>
+                <span class="text-[11px] font-semibold text-muted line-through">Normal Rp375.000/thn</span>
+              </div>
+              <p class="mt-1 text-[11px] font-semibold text-orange">s.d. 31 Des 2026</p>
+              <h4 class="mt-3 text-lg font-extrabold text-ink">Aplikasi Tim Persiapan</h4>
+              <p class="mt-2 text-sm text-muted leading-relaxed flex-1">
+                Hentikan drama grup WA. Crew buka 1 link harian tanpa password, admin atur jadwal pakai PIN.
+                Teruji di lapangan, mis. SPPG Ciwalen Sukaresmi, Cianjur.
+              </p>
+              <a href="https://lp-persiapan.smartchef.my.id" target="_blank" rel="noopener noreferrer"
+                 class="mt-4 inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
+                Cek Aplikasi Tim Persiapan
+              </a>
+            </article>
+
+            <!-- Produk 3 — Revisi #7: hapus "/ RaaS" -->
+            <article class="card bg-white border border-slate-200 rounded-2xl p-5 flex flex-col">
+              <div class="flex items-center gap-2">
+                <span class="inline-flex items-center gap-1 bg-kitchen/10 text-kitchen text-[11px] font-bold px-2.5 py-1 rounded-full">
+                  SKALA 100–10.000+ PORSI/HARI
+                </span>
+              </div>
+              <h4 class="mt-3 text-lg font-extrabold text-ink">CWFN Kitchen OS</h4>
+              <p class="mt-2 text-sm text-muted leading-relaxed">
+                <em>Terima Beres.</em> Siklus menu 5–80 hari tervalidasi gizi &amp; HPP, daftar belanja
+                PREP vs. DIRECT/BDD, lembar receiving, SOP prep vs. cook.
+              </p>
+              <ul class="mt-3 space-y-1.5 text-xs text-muted">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald"></span>Basic — Rp3,5 jt/thn</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald"></span>Pro — Rp8,5 jt/thn</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald"></span>Enterprise — Rp25–35 jt/thn</li>
+              </ul>
+              <!-- GANTI_URL_TERIMA_BERES: ganti href di bawah dengan URL resmi konsultasi Terima Beres -->
+              <a href="#" target="_blank" rel="noopener noreferrer"
+                 class="mt-4 inline-flex items-center justify-center gap-2 bg-kitchen hover:bg-kitchen/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
+                Konsultasi Terima Beres
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION 4: 5 PRINSIP KERJA ===================== -->
+    <section id="prinsip" class="bg-white border-y border-slate-200 py-14 sm:py-20">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <p class="text-xs font-bold tracking-widest uppercase text-orange">Doktrin Smart Chef</p>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-ink tracking-tight">
+          5 Prinsip Kerja Dapur
+        </h2>
+        <p class="mt-3 text-muted leading-relaxed max-w-2xl">
+          Doktrin yang saya pakai di lapangan—dan yang saya tanamkan ke tim dapur klien.
+        </p>
+
+        <div class="mt-8 space-y-3">
+          <details class="group bg-surface border border-slate-200 rounded-2xl px-5 py-4" open>
+            <summary class="flex items-center justify-between gap-4">
+              <span class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-kitchen text-white text-xs font-extrabold flex items-center justify-center shrink-0">1</span>
+                <span class="text-base font-extrabold text-ink">Keluarkan jadwal dari kepala, hentikan drama grup WhatsApp.</span>
+              </span>
+              <svg class="chev shrink-0 text-kitchen" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 pl-10 text-sm text-muted leading-relaxed">
+              Jadwal yang jelas di satu tempat mengalahkan puluhan chat tanya ulang. Semua orang tahu apa yang harus dikerjakan, kapan, dan oleh siapa.
+            </p>
+          </details>
+
+          <details class="group bg-surface border border-slate-200 rounded-2xl px-5 py-4">
+            <summary class="flex items-center justify-between gap-4">
+              <span class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-kitchen text-white text-xs font-extrabold flex items-center justify-center shrink-0">2</span>
+                <span class="text-base font-extrabold text-ink">Pisahkan tegas fase <em>Prep</em> dan <em>Cook</em> (<em>Zero-Mistake</em>).</span>
+              </span>
+              <svg class="chev shrink-0 text-kitchen" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 pl-10 text-sm text-muted leading-relaxed">
+              Prep yang rapi membuat cook berjalan tanpa improvisasi berisiko. Fase yang terpisah mengurangi salah bahan, salah takaran, dan salah urutan.
+            </p>
+          </details>
+
+          <details class="group bg-surface border border-slate-200 rounded-2xl px-5 py-4">
+            <summary class="flex items-center justify-between gap-4">
+              <span class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-kitchen text-white text-xs font-extrabold flex items-center justify-center shrink-0">3</span>
+                <span class="text-base font-extrabold text-ink">Kendalikan anggaran sebelum kompor menyala (<em>Anti-Boncos</em>).</span>
+              </span>
+              <svg class="chev shrink-0 text-kitchen" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 pl-10 text-sm text-muted leading-relaxed">
+              HPP dan belanja dicek di meja perencanaan, bukan di akhir bulan. Kebocoran dicegah, bukan sekadar dicatat.
+            </p>
+          </details>
+
+          <details class="group bg-surface border border-slate-200 rounded-2xl px-5 py-4">
+            <summary class="flex items-center justify-between gap-4">
+              <span class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-kitchen text-white text-xs font-extrabold flex items-center justify-center shrink-0">4</span>
+                <span class="text-base font-extrabold text-ink">Bangun sistem agar dapur jalan tanpa ditunggui terus (siklus hingga 80 hari).</span>
+              </span>
+              <svg class="chev shrink-0 text-kitchen" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 pl-10 text-sm text-muted leading-relaxed">
+              Siklus menu panjang yang tervalidasi membuat dapur punya ritme. Anda tidak perlu hadir setiap menit untuk memastikan semuanya berjalan.
+            </p>
+          </details>
+
+          <!-- Revisi #9: hapus "Problem → Framework → Hasil" -->
+          <details class="group bg-surface border border-slate-200 rounded-2xl px-5 py-4">
+            <summary class="flex items-center justify-between gap-4">
+              <span class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-kitchen text-white text-xs font-extrabold flex items-center justify-center shrink-0">5</span>
+                <span class="text-base font-extrabold text-ink">Mulai dari masalah nyata ke hasil.</span>
+              </span>
+              <svg class="chev shrink-0 text-kitchen" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 pl-10 text-sm text-muted leading-relaxed">
+              Tidak ada solusi yang dipaksakan. Setiap framework lahir dari masalah lapangan yang benar-benar terjadi, lalu diukur hasilnya.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION 5: TESTIMONI ===================== -->
+    <section class="py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <p class="text-xs font-bold tracking-widest uppercase text-orange">Bukti Lapangan</p>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-ink tracking-tight max-w-3xl">
+          Yang sudah dipakai di dapur nyata.
+        </h2>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-5">
+          <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+            <div class="flex items-center gap-1 text-orange mb-3" aria-label="5 bintang">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">
+              "Sejak pakai Aplikasi Tim Persiapan, crew tidak lagi tanya jadwal di grup WA.
+              Tinggal buka link harian, kerja sesuai urutan. Prep dan cook jauh lebih rapi."
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-200">
+              <p class="text-sm font-extrabold text-ink">Chef Aldy</p>
+              <p class="text-xs text-muted">SPPG Ciwalen Sukaresmi, Cianjur</p>
+            </div>
+          </article>
+
+          <article class="bg-white border border-dashed border-slate-300 rounded-2xl p-6 shadow-sm flex flex-col justify-center">
+            <p class="text-sm font-semibold text-muted leading-relaxed">
+              Slot testimoni katering / dapur lain.
+            </p>
+            <p class="mt-2 text-xs text-muted">
+              (Akan diisi dengan pengalaman klien nyata—tidak ada klaim tanpa bukti.)
+            </p>
+          </article>
+
+          <article class="bg-white border border-dashed border-slate-300 rounded-2xl p-6 shadow-sm flex flex-col justify-center">
+            <p class="text-sm font-semibold text-muted leading-relaxed">
+              Slot testimoni katering / dapur lain.
+            </p>
+            <p class="mt-2 text-xs text-muted">
+              (Akan diisi dengan pengalaman klien nyata—tidak ada klaim tanpa bukti.)
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: SOSIAL MEDIA ===================== -->
+    <section id="sosial-media" class="bg-white border-t border-slate-200 py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <p class="text-xs font-bold tracking-widest uppercase text-orange">Ikuti Praktik &amp; Diskusi Harian</p>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-ink tracking-tight max-w-3xl">
+          Konten harian, demo, dan diskusi—di kanal resmi berikut.
+        </h2>
+        <p class="mt-3 text-muted leading-relaxed max-w-2xl">
+          Tiga kanal resmi Chef Warman. Pilih yang paling nyaman untuk Anda—semua konten
+          berangkat dari realitas dapur, bukan teori seminar.
+        </p>
+
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+          <!-- Instagram -->
+          <article class="card bg-surface border border-slate-200 rounded-2xl p-6 flex flex-col">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white"
+                 style="background: linear-gradient(135deg, #F58529 0%, #DD2A7B 50%, #8134AF 100%);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/>
+              </svg>
+            </div>
+            <p class="text-[11px] font-bold tracking-widest uppercase text-orange">Tips Harian &amp; Reels</p>
+            <h3 class="mt-1 text-lg font-extrabold text-ink">Instagram @chef_warman</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed flex-1">
+              Konten singkat realitas dapur, <em>carousel</em> sistem kerja, dan info jadwal Webinar Sabtu.
+            </p>
+            <a href="https://www.instagram.com/chef_warman/" target="_blank" rel="noopener noreferrer"
+               class="mt-5 inline-flex items-center justify-center gap-2 bg-kitchen hover:bg-kitchen/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
+              Ikuti di Instagram
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- YouTube -->
+          <article class="card bg-surface border border-slate-200 rounded-2xl p-6 flex flex-col">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white"
+                 style="background: #FF0000;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="3"/>
+                <path d="M10 9l5 3-5 3V9z" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <p class="text-[11px] font-bold tracking-widest uppercase text-orange">Video Demo &amp; Studi Kasus</p>
+            <h3 class="mt-1 text-lg font-extrabold text-ink">YouTube @chef_warman</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed flex-1">
+              Penjelasan mendalam alur kerja sistem dapur, <em>Shorts</em>, dan cuplikan diskusi lapangan.
+            </p>
+            <a href="https://youtube.com/@chef_warman?si=fCtDuWG09HCFrl4P" target="_blank" rel="noopener noreferrer"
+               class="mt-5 inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
+              Tonton di YouTube
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Facebook -->
+          <article class="card bg-surface border border-slate-200 rounded-2xl p-6 flex flex-col">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white"
+                 style="background: #1877F2;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4V14h2.7v8h3.4z"/>
+              </svg>
+            </div>
+            <p class="text-[11px] font-bold tracking-widest uppercase text-orange">Komunitas &amp; Update</p>
+            <h3 class="mt-1 text-lg font-extrabold text-ink">Facebook Chef Warman</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed flex-1">
+              Diskusi santai dan berbagi pengalaman seputar manajemen dapur serta bisnis F&amp;B.
+            </p>
+            <a href="https://www.facebook.com/share/1A7u4maQV2/" target="_blank" rel="noopener noreferrer"
+               class="mt-5 inline-flex items-center justify-center gap-2 bg-kitchen hover:bg-kitchen/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
+              Terhubung di Facebook
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-ink text-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Identitas -->
+        <div>
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-lg overflow-hidden logo-fallback text-[10px] shrink-0">
+              <img src="assets/logo-cwfn.png" alt="Logo CWFN" class="w-full h-full object-contain bg-white" onerror="this.style.display='none'">
+            </span>
+            <div>
+              <p class="text-base font-extrabold text-white leading-tight">Chef Warman</p>
+              <p class="text-xs text-slate-400">PT Baamiis Berkah Nusantara (CWFN)</p>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-slate-400 leading-relaxed">
+            Pusat otoritas sistem operasional dapur—dari ilmu sampai tools.
+          </p>
+
+          <!-- Ikon Sosial Media cepat -->
+          <div class="mt-5">
+            <p class="text-[11px] font-bold tracking-widest uppercase text-orange mb-2">Sosial Media Resmi</p>
+            <div class="flex items-center gap-2">
+              <a href="https://www.instagram.com/chef_warman/" target="_blank" rel="noopener noreferrer"
+                 aria-label="Instagram @chef_warman"
+                 class="w-10 h-10 rounded-lg bg-slate-800 hover:bg-orange transition flex items-center justify-center text-slate-200 hover:text-white">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/>
+                </svg>
+              </a>
+              <a href="https://youtube.com/@chef_warman?si=fCtDuWG09HCFrl4P" target="_blank" rel="noopener noreferrer"
+                 aria-label="YouTube @chef_warman"
+                 class="w-10 h-10 rounded-lg bg-slate-800 hover:bg-orange transition flex items-center justify-center text-slate-200 hover:text-white">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="5" width="20" height="14" rx="3"/>
+                  <path d="M10 9l5 3-5 3V9z" fill="currentColor" stroke="none"/>
+                </svg>
+              </a>
+              <a href="https://www.facebook.com/share/1A7u4maQV2/" target="_blank" rel="noopener noreferrer"
+                 aria-label="Facebook Chef Warman"
+                 class="w-10 h-10 rounded-lg bg-slate-800 hover:bg-orange transition flex items-center justify-center text-slate-200 hover:text-white">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4V14h2.7v8h3.4z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kontak -->
+        <div>
+          <p class="text-xs font-bold tracking-widest uppercase text-orange">Kontak</p>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li>
+              <a href="https://wa.me/6281545054467" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 text-slate-200 hover:text-orange transition">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.5 2.1L8 9.6a16 16 0 006 6l1.2-1.2a2 2 0 012.1-.5c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z"/>
+                </svg>
+                WhatsApp 0815-4505-4467
+              </a>
+            </li>
+            <li>
+              <a href="mailto:chefwarman131@gmail.com"
+                 class="inline-flex items-center gap-2 text-slate-200 hover:text-orange transition">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>
+                </svg>
+                chefwarman131@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tautan Ekosistem -->
+        <div>
+          <p class="text-xs font-bold tracking-widest uppercase text-orange">Tautan Ekosistem</p>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="https://smartchef.my.id" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-orange transition">smartchef.my.id</a></li>
+            <!-- GANTI_URL_TOKO_GRATIS: ganti href di bawah dengan URL resmi SmartChef Toko -->
+            <li><a href="#" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-orange transition">SmartChef Toko (Gratis)</a></li>
+            <li><a href="https://lp-persiapan.smartchef.my.id" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-orange transition">lp-persiapan.smartchef.my.id</a></li>
+            <li><a href="https://udea-digital-entrepreneur-academy.ai.studio/?ref=002UDEA4602UW" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-orange transition">UDEA — Digital Entrepreneur Academy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Revisi #8: WHITE GAP -> 3 Pilar -->
+      <div class="mt-10 pt-6 border-t border-slate-700/60 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>© <span id="year">2026</span> Chef Warman — PT Baamiis Berkah Nusantara (CWFN).</p>
+        <p class="text-center sm:text-right">Dibangun dengan 3 Pilar: Edukasi (UDEA) · Tools (SmartChef) · Sistem Dapur (CWFN).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== SCRIPT RINGAN ===================== -->
+  <script>
+    // Tahun otomatis di footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Toggle menu mobile
+    (function () {
+      var btn = document.getElementById('menuBtn');
+      var menu = document.getElementById('mobileMenu');
+      var icon = document.getElementById('iconMenu');
+
+      function close() {
+        menu.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+        icon.innerHTML = '<path d="M4 7h16M4 12h16M4 17h16"/>';
+      }
+      function open() {
+        menu.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+        icon.innerHTML = '<path d="M6 6l12 12M18 6L6 18"/>';
+      }
+
+      btn.addEventListener('click', function () {
+        if (menu.classList.contains('hidden')) open(); else close();
+      });
+
+      menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', close);
+      });
+
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 1024) close();
+      });
+    })();
+
+    // Isi kartu "Jadwal Sabtu Ini" dari WEBINAR_CONFIG
+    (function () {
+      var cfg = window.WEBINAR_CONFIG || {};
+      var elTanggal = document.getElementById('webinarTanggal');
+      var elTema = document.getElementById('webinarTema');
+      var elLink = document.getElementById('webinarLink');
+
+      if (elTanggal) elTanggal.textContent = cfg.tanggalSabtu || 'Sabtu ini, 19.30 – 20.30 WIB';
+      if (elTema) elTema.textContent = cfg.temaMingguIni || '';
+
+      if (elLink && cfg.linkGrupAtauZoom && cfg.linkGrupAtauZoom.trim() !== '') {
+        elLink.href = cfg.linkGrupAtauZoom;
+        elLink.classList.remove('hidden');
+      }
+    })();
+
+    // Form pendaftaran webinar -> API D1 + WhatsApp (paralel, WA tidak tertahan)
+    (function () {
+      var form = document.getElementById("webinarForm");
+      if (!form) return;
+
+      // ==== GANTI dengan URL Worker Anda ====
+      var LEAD_API_URL = "https://lead-collector.username.workers.dev/api/lead";
+      // =====================================
+
+      var errorBox = document.getElementById("formError");
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        var nama = (document.getElementById("wbNama").value || "").trim();
+        var wa = (document.getElementById("wbWa").value || "").trim();
+        var jenis = (document.getElementById("wbJenis").value || "").trim();
+        var tema = (document.getElementById("wbTema").value || "").trim();
+
+        if (!nama || !wa || !jenis || !tema) {
+          if (errorBox) errorBox.classList.remove("hidden");
+          return;
+        }
+        if (errorBox) errorBox.classList.add("hidden");
+
+        var cfg = window.WEBINAR_CONFIG || {};
+        var targetWa = cfg.nomorWa || "6281545054467";
+        var jadwal = cfg.tanggalSabtu || "Sabtu, 19.30 – 20.30 WIB";
+
+        // 1) Kirim ke Lead Collector (maks. tunggu 1,2 detik agar WA tidak terhambat)
+        var payload = {
+          source: "webinar_sabtu",
+          name: nama,
+          wa_number: wa,
+          business_type: jenis,
+          interest_or_topic: tema,
+          lead_status: "new",
+          meta: { jadwal: jadwal },
+        };
+
+        try {
+          var controller = new AbortController();
+          var timer = setTimeout(function () {
+            controller.abort();
+          }, 1200);
+          await fetch(LEAD_API_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+            keepalive: true,
+            signal: controller.signal,
+          });
+          clearTimeout(timer);
+        } catch (_) {
+          // Tetap lanjut buka WA meski jaringan lambat / API gagal
+        }
+
+        // 2) Buka WhatsApp seperti biasa
+        var pesan = [
+          "Halo Chef Warman, saya mau daftar *Webinar Gratis Mingguan*:",
+          "",
+          "• Nama: " + nama,
+          "• No. WA: " + wa,
+          "• Jenis Usaha/Dapur: " + jenis,
+          "• Tema Pilihan: " + tema,
+          "• Jadwal: " + jadwal,
+          "",
+          "Mohon info link Zoom/Grup WA-nya. Terima kasih!",
+        ].join("\n");
+
+        var waUrl =
+          "https://wa.me/" + targetWa + "?text=" + encodeURIComponent(pesan);
+        window.open(waUrl, "_blank", "noopener,noreferrer");
+      });
+    })();
+  </script>
 </body>
 </html>
