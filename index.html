@@ -9,7 +9,6 @@
   <meta name="author" content="Chef Warman" />
   <link rel="canonical" href="https://chefwarman.my.id/" />
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://chefwarman.my.id/" />
   <meta property="og:title" content="Chef Warman | Dapur Berantakan Bukan Salah Tim Anda — Tapi Sistemnya" />
@@ -17,16 +16,13 @@
   <meta property="og:image" content="https://chefwarman.my.id/assets/logo-cwfn.png" />
   <meta property="og:locale" content="id_ID" />
 
-  <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Chef Warman | Konsultan Sistem Dapur" />
   <meta name="twitter:description" content="Praktisi dapur massal & konsultan sistem operasional dapur. Webinar gratis setiap Sabtu 19.30 WIB. Ekosistem CWFN, SmartChef, UDEA." />
   <meta name="twitter:image" content="https://chefwarman.my.id/assets/logo-cwfn.png" />
 
-  <!-- Favicon SVG inline -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F4C5C'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='30' font-weight='700' fill='%23E36414' text-anchor='middle'%3ECW%3C/text%3E%3C/svg%3E" />
 
-  <!-- JSON-LD Schema: Person (Chef Warman) + sameAs lintas platform -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -62,7 +58,6 @@
   }
   </script>
 
-  <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -108,38 +103,6 @@
       html { scroll-behavior: auto; }
       .card, .chev { transition: none; }
     }
-
-    .form-field {
-      width: 100%;
-      background: #fff;
-      border: 1.5px solid #CBD5E1;
-      border-radius: 0.75rem;
-      padding: 0.75rem 0.9rem;
-      font-size: 0.95rem;
-      color: #0F172A;
-      transition: border-color .15s ease, box-shadow .15s ease;
-      -webkit-appearance: none;
-      appearance: none;
-    }
-    .form-field:focus {
-      outline: none;
-      border-color: #0F4C5C;
-      box-shadow: 0 0 0 3px rgba(15,76,92,.15);
-    }
-    .form-label {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: #0F172A;
-      margin-bottom: 0.35rem;
-    }
-    select.form-field {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%230F4C5C' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 0.9rem center;
-      background-size: 16px;
-      padding-right: 2.4rem;
-    }
   </style>
 </head>
 
@@ -148,13 +111,13 @@
   <!-- ===================== KONFIGURASI WEBINAR (EDIT DI SINI) ===================== -->
   <script>
     /* ============================================================
-       EDIT BAGIAN INI SAJA UNTUK MENGUBAH TEMA MINGGU BERJALAN.
-       Tidak perlu menyentuh struktur HTML di bawah.
+       EDIT BAGIAN INI SAJA SETIAP GANTI JADWAL / LINK CRM WEBINAR.
+       Cukup ganti URL di dalam linkDaftar.
        ============================================================ */
     var WEBINAR_CONFIG = {
       tanggalSabtu: "Sabtu ini, 19.30 – 20.30 WIB",
-      temaMingguIni: "Cara Buka Toko Online F&B Gratis — etalase 5 menit, order otomatis via WhatsApp",
-      linkGrupAtauZoom: "",
+      temaMingguIni: "Free Webinar Setiap Sabtu Malam — buat kamu yang mau naik level",
+      linkDaftar: "https://crm.chefwarman.my.id/daftar.html?s=free-webinar&c=webinar+jan+2027&t=Daftar+Free+Webinar&d=Free+Webinar+Setiap+Sabtu+Malam+buat+kamu+yang+mau+naik+level&thanks=Selamat%2C+kamu+akan+naik+level&gate=1&ig=https%3A%2F%2Fwww.instagram.com%2Fchef_warman&yt=https%3A%2F%2Fyoutube.com%2F%40chef_warman%3Fsi%3DOOF-kKW1eizzrGZU&fb=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100088647772374&wa=https%3A%2F%2Fchat.whatsapp.com%2FGzbVShhGSJpBImbSqbfrp9%3Fs%3Dcl%26p%3Da%26iam%3D2",
       nomorWa: "6281545054467"
     };
     /* ============================================================ */
@@ -237,7 +200,6 @@
           siap sebelum jam sibuk.
         </p>
 
-        <!-- CTA (Revisi #3 & #4) -->
         <div class="mt-7 flex flex-col sm:flex-row gap-3">
           <a href="https://smartchef.my.id" target="_blank" rel="noopener noreferrer"
              class="inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange/90 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-orange/20 transition">
@@ -317,7 +279,6 @@
             </p>
           </article>
 
-          <!-- Revisi #1: WHITE GAP -> Pendekatan Hasil Akhir -->
           <article class="card bg-surface border border-slate-200 rounded-2xl p-6">
             <div class="w-11 h-11 rounded-xl bg-orange/10 text-orange flex items-center justify-center mb-4">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -361,7 +322,7 @@
             </span>
             <span class="inline-flex items-center gap-1.5 bg-emerald/10 text-emerald text-[11px] font-bold px-3 py-1.5 rounded-full">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-              Terbatas • Wajib Daftar via WA
+              Terbatas • Wajib Daftar via Halaman Resmi
             </span>
           </div>
 
@@ -374,7 +335,6 @@
             bersama Chef Warman. Belum siap beli tools atau membership? Mulai dari sini—gratis.
           </p>
 
-          <!-- Revisi #2: syarat wajib follow medsos -->
           <div class="mt-2 inline-flex items-start gap-2 bg-kitchen/5 border border-kitchen/20 rounded-xl px-4 py-3 text-sm text-ink max-w-2xl">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F4C5C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 mt-0.5" aria-hidden="true">
               <path d="M20 6L9 17l-5-5"/>
@@ -399,12 +359,8 @@
               <p id="webinarTanggal" class="mt-1 text-lg sm:text-xl font-extrabold text-ink leading-snug"></p>
               <p id="webinarTema" class="mt-2 text-sm sm:text-base text-muted leading-relaxed"></p>
               <div class="mt-4 flex flex-col sm:flex-row gap-2">
-                <a id="webinarLink" href="#" target="_blank" rel="noopener noreferrer"
-                   class="hidden inline-flex items-center justify-center gap-2 bg-kitchen hover:bg-kitchen/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
-                  Buka Link Grup / Meeting
-                </a>
-                <a href="#formWebinar"
-                   class="inline-flex items-center justify-center gap-2 border-2 border-orange text-orange hover:bg-orange hover:text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
+                <a href="#daftarWebinar"
+                   class="js-link-daftar inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition shadow-md shadow-orange/20">
                   Daftar Webinar Gratis
                 </a>
               </div>
@@ -418,7 +374,7 @@
             4 Tema Utama (Rotasi Mingguan) + Sesi Diskusi
           </h3>
           <p class="mt-2 text-sm text-muted leading-relaxed max-w-2xl">
-            Tema berputar tiap minggu. Pilih tema yang paling ingin Anda bahas di form pendaftaran—
+            Tema berputar tiap minggu. Pilih tema yang paling ingin Anda bahas di halaman pendaftaran—
             sesi diskusi tetap terbuka untuk semua kendala dapur/bisnis F&amp;B.
           </p>
 
@@ -495,72 +451,37 @@
           </div>
         </div>
 
-        <!-- FORM PENDAFTARAN -->
-        <div id="formWebinar" class="mt-10 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+        <!-- CTA PENDAFTARAN (LANGSUNG KE CRM) -->
+        <div id="daftarWebinar" class="mt-10 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
           <div class="max-w-2xl">
             <p class="text-xs font-bold tracking-widest uppercase text-orange">Pendaftaran</p>
             <h3 class="mt-1 text-xl sm:text-2xl font-extrabold text-ink tracking-tight">
-              Daftar Webinar Gratis — Kirim via WhatsApp
+              Daftar Webinar Gratis via Halaman CRM Resmi
             </h3>
             <p class="mt-2 text-sm text-muted leading-relaxed">
-              Isi 4 kolom di bawah, lalu klik tombol. Pesan akan otomatis terformat di WhatsApp
-              Chef Warman—Anda tinggal tekan kirim. Tanpa biaya, tanpa aplikasi tambahan.
+              Pendaftaran dilakukan di halaman resmi CRM Webinar Chef Warman. Anda akan mengisi data singkat,
+              memverifikasi syarat follow media sosial, lalu mendapat akses ke halaman konfirmasi dan grup WhatsApp.
             </p>
 
-            <form id="webinarForm" class="mt-6 space-y-4" novalidate>
-              <div>
-                <label class="form-label" for="wbNama">Nama Lengkap <span class="text-orange">*</span></label>
-                <input id="wbNama" name="wbNama" type="text" required
-                       class="form-field" placeholder="Contoh: Budi Santoso" autocomplete="name" />
-              </div>
-
-              <div>
-                <label class="form-label" for="wbWa">Nomor WhatsApp Aktif <span class="text-orange">*</span></label>
-                <input id="wbWa" name="wbWa" type="tel" required inputmode="tel"
-                       class="form-field" placeholder="Contoh: 0812xxxxxxx" autocomplete="tel" />
-              </div>
-
-              <div>
-                <label class="form-label" for="wbJenis">Jenis Usaha / Dapur <span class="text-orange">*</span></label>
-                <select id="wbJenis" name="wbJenis" required class="form-field">
-                  <option value="">— Pilih salah satu —</option>
-                  <option value="Pelaku F&B">Pelaku F&amp;B</option>
-                  <option value="Katering">Katering</option>
-                  <option value="Dapur MBG-SPPG">Dapur MBG-SPPG</option>
-                  <option value="Chef">Chef</option>
-                  <option value="Pemula">Pemula</option>
-                </select>
-              </div>
-
-              <div>
-                <label class="form-label" for="wbTema">Tema yang Paling Ingin Dibahas <span class="text-orange">*</span></label>
-                <select id="wbTema" name="wbTema" required class="form-field">
-                  <option value="">— Pilih tema —</option>
-                  <option value="Cara Buka Toko Online F&B Gratis">Cara Buka Toko Online F&amp;B Gratis</option>
-                  <option value="Cara Operasional Aplikasi Tim Persiapan">Cara Operasional Aplikasi Tim Persiapan</option>
-                  <option value="Cara Tambah Belajar & Tambah Income dengan UDEA">Cara Tambah Belajar &amp; Tambah Income dengan UDEA</option>
-                  <option value="Operasional CWFN Kitchen OS">Operasional CWFN Kitchen OS</option>
-                  <option value="Semua Tema / Diskusi Umum">Semua Tema / Diskusi Umum</option>
-                </select>
-              </div>
-
-              <p id="formError" class="hidden text-sm font-semibold text-red-600">
-                Mohon lengkapi semua kolom bertanda * sebelum mendaftar.
-              </p>
-
-              <button type="submit"
-                      class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange/90 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-orange/20 transition">
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <a href="https://crm.chefwarman.my.id/daftar.html?s=free-webinar&c=webinar+jan+2027&t=Daftar+Free+Webinar&d=Free+Webinar+Setiap+Sabtu+Malam+buat+kamu+yang+mau+naik+level&thanks=Selamat%2C+kamu+akan+naik+level&gate=1&ig=https%3A%2F%2Fwww.instagram.com%2Fchef_warman&yt=https%3A%2F%2Fyoutube.com%2F%40chef_warman%3Fsi%3DOOF-kKW1eizzrGZU&fb=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100088647772374&wa=https%3A%2F%2Fchat.whatsapp.com%2FGzbVShhGSJpBImbSqbfrp9%3Fs%3Dcl%26p%3Da%26iam%3D2"
+                 target="_blank" rel="noopener noreferrer"
+                 class="js-link-daftar w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange/90 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-orange/20 transition">
                 Daftar Webinar Gratis Sekarang
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                  <path d="M7 17L17 7M9 7h8v8"/>
                 </svg>
-              </button>
+              </a>
+              <a href="https://wa.me/6281545054467" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-2 border-2 border-kitchen text-kitchen hover:bg-kitchen hover:text-white font-bold px-6 py-3.5 rounded-xl transition">
+                Tanya via WhatsApp
+              </a>
+            </div>
 
-              <p class="text-xs text-muted leading-relaxed">
-                Dengan mendaftar, Anda akan diarahkan ke WhatsApp resmi Chef Warman
-                (<strong class="text-ink">0815-4505-4467</strong>) dengan pesan terformat otomatis.
-              </p>
-            </form>
+            <p class="mt-4 text-xs text-muted leading-relaxed">
+              Halaman pendaftaran resmi: <strong class="text-ink">crm.chefwarman.my.id</strong> •
+              Syarat: follow minimal salah satu akun medsos Chef Warman.
+            </p>
           </div>
         </div>
 
@@ -571,12 +492,10 @@
     <section class="py-14 sm:py-20 bg-white border-t border-slate-200">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <p class="text-xs font-bold tracking-widest uppercase text-orange">Pilih Jalur Anda</p>
-        <!-- Revisi #5: bahasa bayi -->
         <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-ink tracking-tight max-w-3xl">
           Dua pilar. Satu tujuan: dapur Anda profit dan bisa jalan sendiri tanpa harus terus diawasi.
         </h2>
 
-        <!-- PILAR 1: UDEA -->
         <div id="belajar" class="mt-9 bg-surface border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
           <div class="flex flex-col sm:flex-row sm:items-center gap-4">
             <span class="w-16 h-16 rounded-xl overflow-hidden logo-fallback text-xs shrink-0">
@@ -604,7 +523,6 @@
           </div>
         </div>
 
-        <!-- PILAR 2: SMART CHEF -->
         <div id="tools" class="mt-8 bg-surface border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
           <div class="flex flex-col sm:flex-row sm:items-center gap-4">
             <span class="w-16 h-16 rounded-xl overflow-hidden logo-fallback text-xs shrink-0">
@@ -627,8 +545,6 @@
           </div>
 
           <div class="mt-7 grid md:grid-cols-3 gap-5">
-
-            <!-- Produk 1 — Revisi #2 & #6: hapus "Lead Magnet F&B" + tambah syarat follow medsos -->
             <article class="card bg-white border border-slate-200 rounded-2xl p-5 flex flex-col">
               <div class="flex items-center gap-2">
                 <span class="inline-flex items-center gap-1 bg-emerald/10 text-emerald text-[11px] font-bold px-2.5 py-1 rounded-full">
@@ -647,14 +563,13 @@
                 </svg>
                 <span>Wajib follow minimal <strong>salah satu</strong> akun medsos resmi Chef Warman.</span>
               </div>
-              <!-- GANTI_URL_TOKO_GRATIS: ganti href di bawah dengan URL resmi SmartChef Toko -->
+              <!-- GANTI_URL_TOKO_GRATIS -->
               <a href="#" target="_blank" rel="noopener noreferrer"
                  class="mt-4 inline-flex items-center justify-center gap-2 bg-kitchen hover:bg-kitchen/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
                 Buat Toko Gratis
               </a>
             </article>
 
-            <!-- Produk 2 -->
             <article class="card bg-white border border-slate-200 rounded-2xl p-5 flex flex-col">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="inline-flex items-center gap-1 bg-orange text-white text-[11px] font-bold px-2.5 py-1 rounded-full">
@@ -674,7 +589,6 @@
               </a>
             </article>
 
-            <!-- Produk 3 — Revisi #7: hapus "/ RaaS" -->
             <article class="card bg-white border border-slate-200 rounded-2xl p-5 flex flex-col">
               <div class="flex items-center gap-2">
                 <span class="inline-flex items-center gap-1 bg-kitchen/10 text-kitchen text-[11px] font-bold px-2.5 py-1 rounded-full">
@@ -691,7 +605,7 @@
                 <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald"></span>Pro — Rp8,5 jt/thn</li>
                 <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald"></span>Enterprise — Rp25–35 jt/thn</li>
               </ul>
-              <!-- GANTI_URL_TERIMA_BERES: ganti href di bawah dengan URL resmi konsultasi Terima Beres -->
+              <!-- GANTI_URL_TERIMA_BERES -->
               <a href="#" target="_blank" rel="noopener noreferrer"
                  class="mt-4 inline-flex items-center justify-center gap-2 bg-kitchen hover:bg-kitchen/90 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition">
                 Konsultasi Terima Beres
@@ -766,7 +680,6 @@
             </p>
           </details>
 
-          <!-- Revisi #9: hapus "Problem → Framework → Hasil" -->
           <details class="group bg-surface border border-slate-200 rounded-2xl px-5 py-4">
             <summary class="flex items-center justify-between gap-4">
               <span class="flex items-start gap-3">
@@ -844,8 +757,6 @@
         </p>
 
         <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-
-          <!-- Instagram -->
           <article class="card bg-surface border border-slate-200 rounded-2xl p-6 flex flex-col">
             <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white"
                  style="background: linear-gradient(135deg, #F58529 0%, #DD2A7B 50%, #8134AF 100%);">
@@ -869,7 +780,6 @@
             </a>
           </article>
 
-          <!-- YouTube -->
           <article class="card bg-surface border border-slate-200 rounded-2xl p-6 flex flex-col">
             <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white"
                  style="background: #FF0000;">
@@ -892,7 +802,6 @@
             </a>
           </article>
 
-          <!-- Facebook -->
           <article class="card bg-surface border border-slate-200 rounded-2xl p-6 flex flex-col">
             <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white"
                  style="background: #1877F2;">
@@ -923,8 +832,6 @@
   <footer class="bg-ink text-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
       <div class="grid md:grid-cols-3 gap-8">
-
-        <!-- Identitas -->
         <div>
           <div class="flex items-center gap-3">
             <span class="w-10 h-10 rounded-lg overflow-hidden logo-fallback text-[10px] shrink-0">
@@ -939,7 +846,6 @@
             Pusat otoritas sistem operasional dapur—dari ilmu sampai tools.
           </p>
 
-          <!-- Ikon Sosial Media cepat -->
           <div class="mt-5">
             <p class="text-[11px] font-bold tracking-widest uppercase text-orange mb-2">Sosial Media Resmi</p>
             <div class="flex items-center gap-2">
@@ -971,7 +877,6 @@
           </div>
         </div>
 
-        <!-- Kontak -->
         <div>
           <p class="text-xs font-bold tracking-widest uppercase text-orange">Kontak</p>
           <ul class="mt-3 space-y-2 text-sm">
@@ -996,20 +901,19 @@
           </ul>
         </div>
 
-        <!-- Tautan Ekosistem -->
         <div>
           <p class="text-xs font-bold tracking-widest uppercase text-orange">Tautan Ekosistem</p>
           <ul class="mt-3 space-y-2 text-sm">
             <li><a href="https://smartchef.my.id" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-orange transition">smartchef.my.id</a></li>
-            <!-- GANTI_URL_TOKO_GRATIS: ganti href di bawah dengan URL resmi SmartChef Toko -->
+            <!-- GANTI_URL_TOKO_GRATIS -->
             <li><a href="#" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-orange transition">SmartChef Toko (Gratis)</a></li>
             <li><a href="https://lp-persiapan.smartchef.my.id" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-orange transition">lp-persiapan.smartchef.my.id</a></li>
             <li><a href="https://udea-digital-entrepreneur-academy.ai.studio/?ref=002UDEA4602UW" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-orange transition">UDEA — Digital Entrepreneur Academy</a></li>
+            <li><a href="https://crm.chefwarman.my.id/daftar.html?s=free-webinar" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-orange transition">CRM Webinar Gratis</a></li>
           </ul>
         </div>
       </div>
 
-      <!-- Revisi #8: WHITE GAP -> 3 Pilar -->
       <div class="mt-10 pt-6 border-t border-slate-700/60 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
         <p>© <span id="year">2026</span> Chef Warman — PT Baamiis Berkah Nusantara (CWFN).</p>
         <p class="text-center sm:text-right">Dibangun dengan 3 Pilar: Edukasi (UDEA) · Tools (SmartChef) · Sistem Dapur (CWFN).</p>
@@ -1019,7 +923,6 @@
 
   <!-- ===================== SCRIPT RINGAN ===================== -->
   <script>
-    // Tahun otomatis di footer
     document.getElementById('year').textContent = new Date().getFullYear();
 
     // Toggle menu mobile
@@ -1052,96 +955,23 @@
       });
     })();
 
-    // Isi kartu "Jadwal Sabtu Ini" dari WEBINAR_CONFIG
+    // Isi kartu Jadwal Sabtu Ini + sinkronkan semua tombol Daftar Webinar
     (function () {
       var cfg = window.WEBINAR_CONFIG || {};
       var elTanggal = document.getElementById('webinarTanggal');
       var elTema = document.getElementById('webinarTema');
-      var elLink = document.getElementById('webinarLink');
 
       if (elTanggal) elTanggal.textContent = cfg.tanggalSabtu || 'Sabtu ini, 19.30 – 20.30 WIB';
       if (elTema) elTema.textContent = cfg.temaMingguIni || '';
 
-      if (elLink && cfg.linkGrupAtauZoom && cfg.linkGrupAtauZoom.trim() !== '') {
-        elLink.href = cfg.linkGrupAtauZoom;
-        elLink.classList.remove('hidden');
+      // Semua tombol dengan class js-link-daftar otomatis mengikuti linkDaftar terbaru
+      if (cfg.linkDaftar) {
+        document.querySelectorAll('.js-link-daftar').forEach(function (a) {
+          a.setAttribute('href', cfg.linkDaftar);
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener noreferrer');
+        });
       }
-    })();
-
-    // Form pendaftaran webinar -> API D1 + WhatsApp (paralel, WA tidak tertahan)
-    (function () {
-      var form = document.getElementById("webinarForm");
-      if (!form) return;
-
-      // ==== GANTI dengan URL Worker Anda ====
-      var LEAD_API_URL = "https://lead-collector.username.workers.dev/api/lead";
-      // =====================================
-
-      var errorBox = document.getElementById("formError");
-
-      form.addEventListener("submit", async function (e) {
-        e.preventDefault();
-
-        var nama = (document.getElementById("wbNama").value || "").trim();
-        var wa = (document.getElementById("wbWa").value || "").trim();
-        var jenis = (document.getElementById("wbJenis").value || "").trim();
-        var tema = (document.getElementById("wbTema").value || "").trim();
-
-        if (!nama || !wa || !jenis || !tema) {
-          if (errorBox) errorBox.classList.remove("hidden");
-          return;
-        }
-        if (errorBox) errorBox.classList.add("hidden");
-
-        var cfg = window.WEBINAR_CONFIG || {};
-        var targetWa = cfg.nomorWa || "6281545054467";
-        var jadwal = cfg.tanggalSabtu || "Sabtu, 19.30 – 20.30 WIB";
-
-        // 1) Kirim ke Lead Collector (maks. tunggu 1,2 detik agar WA tidak terhambat)
-        var payload = {
-          source: "webinar_sabtu",
-          name: nama,
-          wa_number: wa,
-          business_type: jenis,
-          interest_or_topic: tema,
-          lead_status: "new",
-          meta: { jadwal: jadwal },
-        };
-
-        try {
-          var controller = new AbortController();
-          var timer = setTimeout(function () {
-            controller.abort();
-          }, 1200);
-          await fetch(LEAD_API_URL, {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-            keepalive: true,
-            signal: controller.signal,
-          });
-          clearTimeout(timer);
-        } catch (_) {
-          // Tetap lanjut buka WA meski jaringan lambat / API gagal
-        }
-
-        // 2) Buka WhatsApp seperti biasa
-        var pesan = [
-          "Halo Chef Warman, saya mau daftar *Webinar Gratis Mingguan*:",
-          "",
-          "• Nama: " + nama,
-          "• No. WA: " + wa,
-          "• Jenis Usaha/Dapur: " + jenis,
-          "• Tema Pilihan: " + tema,
-          "• Jadwal: " + jadwal,
-          "",
-          "Mohon info link Zoom/Grup WA-nya. Terima kasih!",
-        ].join("\n");
-
-        var waUrl =
-          "https://wa.me/" + targetWa + "?text=" + encodeURIComponent(pesan);
-        window.open(waUrl, "_blank", "noopener,noreferrer");
-      });
     })();
   </script>
 </body>
